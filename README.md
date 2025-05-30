@@ -1,4 +1,6 @@
 # Plan-3D
+
+<a href="https://www.buymeacoffee.com/xav59213"> <img src="https://img.buymeacoffee.com/button-api/?text=xav59213&emoji=&slug=xav59213&button_colour=5F7FFF&font_colour=ffffff&font_family=Cookie&outline_colour=000000&coffee_colour=FFDD00" /> 
 Créer son FloorPlan 3D
 ![SALON2](https://github.com/user-attachments/assets/1ee42076-7191-4875-bdd9-020f74329f52)
 ![DEMO](https://github.com/user-attachments/assets/694e8725-9414-497e-859f-d945d662e27f)

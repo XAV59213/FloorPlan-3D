@@ -23,3 +23,7 @@ https://www.photopea.com/
 4 Paramétrage de HomeAssistant.
 
 https://github.com/XAV59213/FloorPlan-3D/blob/main/lovelace.yml
+
+## 🌐 Plus de contenus
+
+Guides, tests produits et actualités Home Assistant sur ma vitrine : [Forum Domotique – vitrine de XAV59213](https://xav59213.github.io/forumdomotique/)
